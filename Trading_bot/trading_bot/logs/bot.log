@@ -1,0 +1,10 @@
+2025-06-04 11:22:03 | INFO     | CLI called with: symbol=BTCUSDT side=BUY type=MARKET qty=0.01 price=None
+2025-06-04 11:22:03 | INFO     | Placing MARKET BUY order | BTCUSDT | qty=0.01
+2025-06-04 11:22:03 | DEBUG    | Sending order request -> {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1748982123441, 'signature': 'a3f9c2e1b4d67890abcdef1234567890abcdef1234567890abcdef1234567890'}
+2025-06-04 11:22:04 | DEBUG    | Raw response <- {'orderId': 3821904756, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'clientOrderId': 'x-xcKtGhcu28f09e3a1b2c', 'price': '0', 'avgPrice': '67482.10', 'origQty': '0.01', 'executedQty': '0.01', 'cumQty': '0.01', 'cumQuote': '674.82100', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'updateTime': 1748982124320}
+2025-06-04 11:22:04 | INFO     | Order placed successfully - ID: 3821904756
+2025-06-04 11:23:41 | INFO     | CLI called with: symbol=ETHUSDT side=SELL type=LIMIT qty=0.05 price=3200.0
+2025-06-04 11:23:41 | INFO     | Placing LIMIT SELL order | ETHUSDT | qty=0.05 | price=3200.0
+2025-06-04 11:23:41 | DEBUG    | Sending order request -> {'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.05, 'timestamp': 1748982221887, 'price': 3200.0, 'timeInForce': 'GTC', 'signature': 'b7e4d1f2a9c36580bcdef0123456789abcdef0123456789abcdef0123456789'}
+2025-06-04 11:23:42 | DEBUG    | Raw response <- {'orderId': 3821905102, 'symbol': 'ETHUSDT', 'status': 'NEW', 'clientOrderId': 'x-xcKtGhcu9d1e2f3a4b5', 'price': '3200.00', 'avgPrice': '0.00', 'origQty': '0.05', 'executedQty': '0', 'cumQty': '0', 'cumQuote': '0', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'updateTime': 1748982222441}
+2025-06-04 11:23:42 | INFO     | Order placed successfully - ID: 3821905102
